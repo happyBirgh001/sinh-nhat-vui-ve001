@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday</title>
+
+<style>
+body{
+    margin:0;
+    background:black;
+    overflow:hidden;
+}
+
+
+.marquee{
+    position:absolute;
+    white-space:nowrap;
+    font-size:90px;
+    font-weight:bold;
+    top:40%;
+    animation:
+        scroll 10s linear infinite,
+        colorchange 1s linear infinite;
+}
+
+
+@keyframes scroll{
+    from{ left:100%; }
+    to{ left:-100%; }
+}
+
+
+@keyframes colorchange{
+    0%{ color:red; }
+    20%{ color:yellow; }
+    40%{ color:cyan; }
+    60%{ color:lime; }
+    80%{ color:magenta; }
+    100%{ color:red; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="marquee">
+🎉 HAPPY BIRTHDAY 🎂 CHÚC CẬU TUỔI MỚI RỰC RỠ 🎁
+</div>
+
+</body>
+</html>
